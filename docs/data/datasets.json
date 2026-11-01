@@ -21952,7 +21952,7 @@
     "paper_entry_id": "",
     "internal_name": "",
     "year": "",
-    "review_status": "",
+    "review_status": "auto-4",
     "addition_method": "",
     "spatial_data_category": "",
     "spatial_data_method": "Stero-seq",
@@ -21961,11 +21961,13 @@
     ],
     "organism": "mouse",
     "tissue": "embryo",
-    "disease": "",
+    "disease": "healthy",
     "tissue_list": [
       "embryo"
     ],
-    "disease_list": [],
+    "disease_list": [
+      "healthy"
+    ],
     "disease_specifics_list": [],
     "n_images": "",
     "n_patients": "",
@@ -27763,6 +27765,113 @@
     "disease": "",
     "tissue_list": [],
     "disease_list": [],
+    "disease_specifics_list": [],
+    "n_images": "",
+    "n_patients": "",
+    "clinical_data": "",
+    "n_markers": "",
+    "markers": "",
+    "markers_list": [],
+    "n_genes": "",
+    "genes": "",
+    "resolution": "",
+    "notes": ""
+  },
+  {
+    "id": "D_SP_NEW_36",
+    "data_doi": "https://doi.org/10.5281/zenodo.20287869",
+    "accession_number": "10.5281/zenodo.20287869",
+    "access_link": "https://doi.org/10.5281/zenodo.20287869",
+    "paper_doi": "https://doi.org/10.1021/cbmi.6c00070",
+    "paper_entry_id": "M_AUTO_570",
+    "internal_name": "MeXpose 2.0",
+    "year": "",
+    "review_status": "auto-1",
+    "addition_method": "citation_chase",
+    "spatial_data_category": "spatial_proteomics",
+    "spatial_data_method": "",
+    "platform_list": [],
+    "organism": "",
+    "tissue": "",
+    "disease": "",
+    "tissue_list": [],
+    "disease_list": [],
+    "disease_specifics_list": [],
+    "n_images": "",
+    "n_patients": "",
+    "clinical_data": "",
+    "n_markers": "",
+    "markers": "",
+    "markers_list": [],
+    "n_genes": "",
+    "genes": "",
+    "resolution": "",
+    "notes": ""
+  },
+  {
+    "id": "D_MULTI_20261101_1.1",
+    "data_doi": "https://doi.org/10.5281/zenodo.21538432",
+    "accession_number": "",
+    "access_link": "https://doi.org/10.5281/zenodo.21538432",
+    "paper_doi": "https://doi.org/10.1016/j.xcrm.2026.103080",
+    "paper_entry_id": "AP_20261005996",
+    "internal_name": "renne2026",
+    "year": "",
+    "review_status": "auto-1",
+    "addition_method": "citation_chase",
+    "spatial_data_category": "multi_omics",
+    "spatial_data_method": "IMC",
+    "platform_list": [
+      "IMC"
+    ],
+    "organism": "Homo sapiens",
+    "tissue": "breast tumor",
+    "disease": "breast cancer",
+    "tissue_list": [
+      "breast tumor"
+    ],
+    "disease_list": [
+      "cancer"
+    ],
+    "disease_specifics_list": [
+      "breast cancer"
+    ],
+    "n_images": "",
+    "n_patients": "",
+    "clinical_data": "",
+    "n_markers": "",
+    "markers": "",
+    "markers_list": [],
+    "n_genes": "",
+    "genes": "",
+    "resolution": "",
+    "notes": ""
+  },
+  {
+    "id": "D_SP_MSI_5",
+    "data_doi": "https://doi.org/10.6084/m9.figshare.34296045",
+    "accession_number": "",
+    "access_link": "https://doi.org/10.6084/m9.figshare.34296045",
+    "paper_doi": "https://doi.org/10.64898/2026.10.14.26365244",
+    "paper_entry_id": "AP_20261006014",
+    "internal_name": "egebjerg2026",
+    "year": "",
+    "review_status": "auto-1",
+    "addition_method": "citation_chase",
+    "spatial_data_category": "spatial_proteomics",
+    "spatial_data_method": "MSI",
+    "platform_list": [
+      "MSI"
+    ],
+    "organism": "Homo sapiens",
+    "tissue": "breast",
+    "disease": "HER2-positive breast cancer",
+    "tissue_list": [
+      "breast"
+    ],
+    "disease_list": [
+      "HER2-positive breast cancer"
+    ],
     "disease_specifics_list": [],
     "n_images": "",
     "n_patients": "",
