@@ -1,27 +1,27 @@
 {
-  "total_papers": 1744,
+  "total_papers": 1760,
   "placeholders": 29,
   "curated": 305,
-  "comp_methods": 692,
-  "applications": 1052,
+  "comp_methods": 697,
+  "applications": 1063,
   "pipeline_counts": {
     "Preprocessing": 101,
     "Framework": 2,
     "phenotyping": 2,
-    "Niche/Neighborhood/domain analysis": 95,
-    "General Framework": 17,
+    "Niche/Neighborhood/domain analysis": 97,
+    "General Framework": 19,
     "Cell segmentation - Imaging based": 71,
-    "Phenotyping": 77,
+    "Phenotyping": 78,
     "Cell segmentation - Transcript based": 13,
     "Cell segmentation - unspecified": 18,
-    "Label separation/pattern extraction - ML": 27,
+    "Label separation/pattern extraction - ML": 28,
     "Foundation model": 19,
-    "Integration of modalities": 24,
+    "Integration of modalities": 26,
     "Clustering": 25,
     "Spatial Variable Genes": 16,
     "Cell-Cell-Communication": 54,
     "spatiotemporal dynamics": 4,
-    "Other": 1237,
+    "Other": 1248,
     "Cell type Deconvolution": 13,
     "inputation": 1,
     "Subcellular localization": 20,
@@ -29,7 +29,7 @@
     "Survival prediction": 33,
     "Analysis/workflow optimization": 3,
     "Virtual staining (transcriptomics)": 6,
-    "Data alignment / integration / imputation": 54,
+    "Data alignment / integration / imputation": 56,
     "single-cell differential expression analysis": 1,
     "Immune infiltration scoring": 2,
     "Virtual staining (proteomics)": 19,
@@ -63,12 +63,12 @@
     "dimensionality reduction?": 1,
     "ML model": 4
   },
-  "total_datasets": 746,
-  "sp_datasets": 292,
+  "total_datasets": 753,
+  "sp_datasets": 293,
   "st_datasets": 195,
   "organism_counts": {
-    "unknown": 319,
-    "human": 251,
+    "unknown": 320,
+    "human": 257,
     "mouse": 101,
     "from M_AUTO_151_20260926352": 1,
     "single cell delte": 1,
@@ -95,7 +95,7 @@
     "Ambystoma mexicanum": 1
   },
   "disease_counts": {
-    "unknown": 395,
+    "unknown": 396,
     "cancer": 31,
     "cancer - advanced": 1,
     "normal / disease": 2,
@@ -118,7 +118,7 @@
     "healthy": 44,
     "melanoma": 10,
     "M_AUTO_100": 1,
-    "colorectal cancer": 20,
+    "colorectal cancer": 25,
     "cancer; lung squamous cell carcinoma": 1,
     "breast cancer": 20,
     "Ewing sarcoma": 1,
@@ -235,7 +235,8 @@
     "ovarian cancer": 1,
     "kidney cancer": 1,
     "acute injury": 1,
-    "ALS": 1
+    "ALS": 1,
+    "rectal cancer": 1
   },
   "marker_counts": {
     "C": 1,
@@ -927,7 +928,7 @@
     "colorectal carcinoma": 1,
     "colon mucosa": 1,
     "appendix": 1,
-    "colorectal cancer": 5,
+    "colorectal cancer": 10,
     "tumor cells": 1,
     "MF tumor biopsy, MF plaque": 1,
     "parasite": 1,
@@ -996,14 +997,15 @@
     "pancreatic cancer": 1,
     "kidney cancer": 1,
     "mouse embryo": 1,
-    "spinal cord": 1
+    "spinal cord": 1,
+    "rectum": 1
   },
   "platform_counts": {
     "CRC TSA mIF": 1,
     "GeoMx Digital Spatial Profiler (DSP); mIF; IHC": 1,
     "IMC": 105,
     "Fluorescent microscopy": 1,
-    "H&E": 2,
+    "H&E": 7,
     "light microscopy": 1,
     "MIBI-TOF": 23,
     "CODEX": 53,
@@ -1037,7 +1039,7 @@
     "IMC+MSI": 1,
     "seqIF": 1,
     "MALDI-MSI": 5,
-    "Orion": 2,
+    "Orion": 3,
     "mfIHC": 1,
     "mIF": 5,
     "Sequential Immunofluorescence": 1,
@@ -1147,7 +1149,7 @@
     "deep visual proteomics": 1
   },
   "disease_clean_counts": {
-    "cancer": 147,
+    "cancer": 152,
     "diabetes type 1": 9,
     "COVID-19": 5,
     "inflammatory bowel disease": 1,
@@ -1243,7 +1245,8 @@
     "ovarian cancer": 1,
     "kidney cancer": 1,
     "acute injury": 1,
-    "ALS": 1
+    "ALS": 1,
+    "rectal cancer": 1
   },
   "disease_specifics_counts": {
     "advanced stage": 1,
@@ -1267,7 +1270,7 @@
     "invasive lobular carcinoma": 1,
     "invasive adenocarcinoma": 1,
     "NSCLC": 16,
-    "colorectal cancer": 20,
+    "colorectal cancer": 25,
     "breast cancer": 20,
     "TNBC": 13,
     "disease-free controls": 1,
@@ -1304,8 +1307,8 @@
     "lung cancer": 2,
     "ovarian cancer": 1
   },
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-06",
   "last_human_review": "2026-10-25",
-  "unreviewed_papers": 1417,
-  "unreviewed_datasets": 646
+  "unreviewed_papers": 1433,
+  "unreviewed_datasets": 653
 }

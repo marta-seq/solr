@@ -27937,7 +27937,7 @@
     "paper_entry_id": "M_AUTO_573",
     "internal_name": "QUEST-data2026",
     "year": "",
-    "review_status": "auto-2",
+    "review_status": "auto-3",
     "addition_method": "citation_chase",
     "spatial_data_category": "unknown",
     "spatial_data_method": "PhenoCycler; PhenoCycler Fusion",
@@ -28118,7 +28118,7 @@
     "paper_entry_id": "AP_20261004977",
     "internal_name": "shiau2024",
     "year": "",
-    "review_status": "auto-3",
+    "review_status": "auto-4",
     "addition_method": "citation_chase",
     "spatial_data_category": "multi_omics",
     "spatial_data_method": "GeoMx DSP",
@@ -28139,7 +28139,7 @@
     "n_patients": "13",
     "clinical_data": "",
     "n_markers": "",
-    "markers": "",
+    "markers": "IL6R; IL6ST; CXCL12; CXCR3; CXCR4; ACKR3; TGFB1; TNFRSF11B; CSF3R; FN1; COL1A1; ITGB1; ITGA5; COL3A1; WNT5A; FZD5; FZD6; FZD8; RYK; WNT3A; WNT2",
     "markers_list": [],
     "n_genes": "",
     "genes": "",
@@ -28565,6 +28565,269 @@
     "access_link": "https://zenodo.org/records/7336448",
     "paper_doi": "https://doi.org/10.5281/zenodo.7336448",
     "paper_entry_id": "AP_20261006042",
+    "internal_name": "",
+    "year": "",
+    "review_status": "auto-1",
+    "addition_method": "citation_chase",
+    "spatial_data_category": "unknown",
+    "spatial_data_method": "",
+    "platform_list": [],
+    "organism": "",
+    "tissue": "",
+    "disease": "",
+    "tissue_list": [],
+    "disease_list": [],
+    "disease_specifics_list": [],
+    "n_images": "",
+    "n_patients": "",
+    "clinical_data": "",
+    "n_markers": "",
+    "markers": "",
+    "markers_list": [],
+    "n_genes": "",
+    "genes": "",
+    "resolution": "",
+    "notes": ""
+  },
+  {
+    "id": "D_SP_ORION_2",
+    "data_doi": "",
+    "accession_number": "",
+    "access_link": "https://data.humantumoratlas.org/publications/hta7_20212_cell_jia-ren-lin",
+    "paper_doi": "",
+    "paper_entry_id": "",
+    "internal_name": "ORION",
+    "year": "",
+    "review_status": "needs_review",
+    "addition_method": "citation_chase",
+    "spatial_data_category": "spatial_proteomics",
+    "spatial_data_method": "ORION",
+    "platform_list": [
+      "Orion"
+    ],
+    "organism": "human",
+    "tissue": "colorectal cancer",
+    "disease": "colorectal cancer",
+    "tissue_list": [
+      "colorectal cancer"
+    ],
+    "disease_list": [
+      "cancer"
+    ],
+    "disease_specifics_list": [
+      "colorectal cancer"
+    ],
+    "n_images": "41",
+    "n_patients": "40",
+    "clinical_data": "",
+    "n_markers": "",
+    "markers": "",
+    "markers_list": [],
+    "n_genes": "",
+    "genes": "",
+    "resolution": "",
+    "notes": ""
+  },
+  {
+    "id": "D_MULTI_HE_1",
+    "data_doi": "",
+    "accession_number": "",
+    "access_link": "https://portal.gdc.cancer.gov/projects/TCGA-COAD",
+    "paper_doi": "",
+    "paper_entry_id": "",
+    "internal_name": "TCGA-COAD",
+    "year": "",
+    "review_status": "needs_review",
+    "addition_method": "citation_chase",
+    "spatial_data_category": "unknown",
+    "spatial_data_method": "H&E",
+    "platform_list": [
+      "H&E"
+    ],
+    "organism": "human",
+    "tissue": "colorectal cancer",
+    "disease": "colorectal cancer",
+    "tissue_list": [
+      "colorectal cancer"
+    ],
+    "disease_list": [
+      "cancer"
+    ],
+    "disease_specifics_list": [
+      "colorectal cancer"
+    ],
+    "n_images": "",
+    "n_patients": "",
+    "clinical_data": "",
+    "n_markers": "",
+    "markers": "",
+    "markers_list": [],
+    "n_genes": "",
+    "genes": "",
+    "resolution": "",
+    "notes": ""
+  },
+  {
+    "id": "D_MULTI_HE_2",
+    "data_doi": "",
+    "accession_number": "",
+    "access_link": "https://portal.gdc.cancer.gov/projects/TCGA-READ",
+    "paper_doi": "",
+    "paper_entry_id": "",
+    "internal_name": "TCGA-READ",
+    "year": "",
+    "review_status": "needs_review",
+    "addition_method": "citation_chase",
+    "spatial_data_category": "unknown",
+    "spatial_data_method": "H&E",
+    "platform_list": [
+      "H&E"
+    ],
+    "organism": "human",
+    "tissue": "rectum",
+    "disease": "rectal cancer",
+    "tissue_list": [
+      "rectum"
+    ],
+    "disease_list": [
+      "rectal cancer"
+    ],
+    "disease_specifics_list": [],
+    "n_images": "",
+    "n_patients": "",
+    "clinical_data": "",
+    "n_markers": "",
+    "markers": "",
+    "markers_list": [],
+    "n_genes": "",
+    "genes": "",
+    "resolution": "",
+    "notes": ""
+  },
+  {
+    "id": "D_MULTI_HE_3",
+    "data_doi": "",
+    "accession_number": "",
+    "access_link": "https://www.cancerimagingarchive.net/collection/cptac-coad/",
+    "paper_doi": "",
+    "paper_entry_id": "",
+    "internal_name": "CPTAC-COAD",
+    "year": "",
+    "review_status": "needs_review",
+    "addition_method": "citation_chase",
+    "spatial_data_category": "unknown",
+    "spatial_data_method": "H&E",
+    "platform_list": [
+      "H&E"
+    ],
+    "organism": "human",
+    "tissue": "colorectal cancer",
+    "disease": "colorectal cancer",
+    "tissue_list": [
+      "colorectal cancer"
+    ],
+    "disease_list": [
+      "cancer"
+    ],
+    "disease_specifics_list": [
+      "colorectal cancer"
+    ],
+    "n_images": "",
+    "n_patients": "",
+    "clinical_data": "",
+    "n_markers": "",
+    "markers": "",
+    "markers_list": [],
+    "n_genes": "",
+    "genes": "",
+    "resolution": "",
+    "notes": ""
+  },
+  {
+    "id": "D_MULTI_HE_4",
+    "data_doi": "",
+    "accession_number": "",
+    "access_link": "https://zenodo.org/records/1214456",
+    "paper_doi": "",
+    "paper_entry_id": "",
+    "internal_name": "NCT-CRC-HE-100K",
+    "year": "",
+    "review_status": "needs_review",
+    "addition_method": "citation_chase",
+    "spatial_data_category": "unknown",
+    "spatial_data_method": "H&E",
+    "platform_list": [
+      "H&E"
+    ],
+    "organism": "human",
+    "tissue": "colorectal cancer",
+    "disease": "colorectal cancer",
+    "tissue_list": [
+      "colorectal cancer"
+    ],
+    "disease_list": [
+      "cancer"
+    ],
+    "disease_specifics_list": [
+      "colorectal cancer"
+    ],
+    "n_images": "100000",
+    "n_patients": "",
+    "clinical_data": "",
+    "n_markers": "",
+    "markers": "",
+    "markers_list": [],
+    "n_genes": "",
+    "genes": "",
+    "resolution": "",
+    "notes": ""
+  },
+  {
+    "id": "D_MULTI_HE_5",
+    "data_doi": "",
+    "accession_number": "",
+    "access_link": "https://zenodo.org/records/1214456",
+    "paper_doi": "",
+    "paper_entry_id": "",
+    "internal_name": "CRC-VAL-HE-7K",
+    "year": "",
+    "review_status": "needs_review",
+    "addition_method": "citation_chase",
+    "spatial_data_category": "unknown",
+    "spatial_data_method": "H&E",
+    "platform_list": [
+      "H&E"
+    ],
+    "organism": "human",
+    "tissue": "colorectal cancer",
+    "disease": "colorectal cancer",
+    "tissue_list": [
+      "colorectal cancer"
+    ],
+    "disease_list": [
+      "cancer"
+    ],
+    "disease_specifics_list": [
+      "colorectal cancer"
+    ],
+    "n_images": "7000",
+    "n_patients": "",
+    "clinical_data": "",
+    "n_markers": "",
+    "markers": "",
+    "markers_list": [],
+    "n_genes": "",
+    "genes": "",
+    "resolution": "",
+    "notes": ""
+  },
+  {
+    "id": "D_MULTI_NEW_20260925414",
+    "data_doi": "https://doi.org/10.5281/zenodo.21312285",
+    "accession_number": "",
+    "access_link": "https://doi.org/10.5281/zenodo.21312285",
+    "paper_doi": "https://doi.org/10.1002/mco2.71173",
+    "paper_entry_id": "AP_20261006060",
     "internal_name": "",
     "year": "",
     "review_status": "auto-1",
