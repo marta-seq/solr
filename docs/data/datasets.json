@@ -21952,7 +21952,7 @@
     "paper_entry_id": "",
     "internal_name": "",
     "year": "",
-    "review_status": "auto-5",
+    "review_status": "auto-6",
     "addition_method": "",
     "spatial_data_category": "",
     "spatial_data_method": "Stero-seq",
@@ -28830,15 +28830,95 @@
     "paper_entry_id": "AP_20261006060",
     "internal_name": "",
     "year": "",
-    "review_status": "auto-1",
+    "review_status": "auto-2",
     "addition_method": "citation_chase",
     "spatial_data_category": "unknown",
-    "spatial_data_method": "",
-    "platform_list": [],
-    "organism": "",
-    "tissue": "",
+    "spatial_data_method": "IMC; DSP",
+    "platform_list": [
+      "IMC; DSP"
+    ],
+    "organism": "human",
+    "tissue": "lymph node",
+    "disease": "cancer; diffuse large B-cell lymphoma",
+    "tissue_list": [
+      "lymph node"
+    ],
+    "disease_list": [
+      "cancer; diffuse large B-cell lymphoma"
+    ],
+    "disease_specifics_list": [],
+    "n_images": "",
+    "n_patients": "45",
+    "clinical_data": "",
+    "n_markers": "",
+    "markers": "CD20; CD68; CD8",
+    "markers_list": [],
+    "n_genes": "",
+    "genes": "",
+    "resolution": "",
+    "notes": ""
+  },
+  {
+    "id": "D_SP_IHC_2",
+    "data_doi": "https://doi.org/10.5281/zenodo.15179608",
+    "accession_number": "10.5281/zenodo.15179608",
+    "access_link": "https://doi.org/10.5281/zenodo.15179608",
+    "paper_doi": "https://doi.org/10.5281/zenodo.15179608",
+    "paper_entry_id": "AP_20261006073",
+    "internal_name": "HER2-IHC-40x: High-Resolution Histopathology Image Dataset for HER2 Scoring in Breast Cancer",
+    "year": "",
+    "review_status": "auto-1",
+    "addition_method": "citation_chase",
+    "spatial_data_category": "spatial_proteomics",
+    "spatial_data_method": "IHC",
+    "platform_list": [
+      "IHC"
+    ],
+    "organism": "human",
+    "tissue": "breast",
+    "disease": "breast cancer",
+    "tissue_list": [
+      "breast"
+    ],
+    "disease_list": [
+      "cancer"
+    ],
+    "disease_specifics_list": [
+      "breast cancer"
+    ],
+    "n_images": "",
+    "n_patients": "",
+    "clinical_data": "",
+    "n_markers": "",
+    "markers": "",
+    "markers_list": [],
+    "n_genes": "",
+    "genes": "",
+    "resolution": "",
+    "notes": ""
+  },
+  {
+    "id": "D_SP_MASSSPECTR_19",
+    "data_doi": "",
+    "accession_number": "PXD086177",
+    "access_link": "https://www.ebi.ac.uk/pride/archive/PXD086177",
+    "paper_doi": "https://doi.org/10.64898/2026.12.07.771318",
+    "paper_entry_id": "AP_20261006069",
+    "internal_name": "",
+    "year": "",
+    "review_status": "auto-1",
+    "addition_method": "citation_chase",
+    "spatial_data_category": "spatial_proteomics",
+    "spatial_data_method": "mass spectrometry proteomics",
+    "platform_list": [
+      "mass spectrometry proteomics"
+    ],
+    "organism": "Perkinsus chesapeaki",
+    "tissue": "zoospore",
     "disease": "",
-    "tissue_list": [],
+    "tissue_list": [
+      "zoospore"
+    ],
     "disease_list": [],
     "disease_specifics_list": [],
     "n_images": "",
