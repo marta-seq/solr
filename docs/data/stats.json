@@ -1,27 +1,27 @@
 {
-  "total_papers": 1778,
+  "total_papers": 1789,
   "placeholders": 29,
   "curated": 305,
-  "comp_methods": 703,
-  "applications": 1075,
+  "comp_methods": 708,
+  "applications": 1081,
   "pipeline_counts": {
     "Preprocessing": 102,
     "Framework": 2,
     "phenotyping": 2,
     "Niche/Neighborhood/domain analysis": 98,
-    "General Framework": 21,
+    "General Framework": 23,
     "Cell segmentation - Imaging based": 72,
     "Phenotyping": 80,
     "Cell segmentation - Transcript based": 13,
     "Cell segmentation - unspecified": 18,
-    "Label separation/pattern extraction - ML": 28,
+    "Label separation/pattern extraction - ML": 29,
     "Foundation model": 19,
     "Integration of modalities": 27,
     "Clustering": 25,
     "Spatial Variable Genes": 16,
     "Cell-Cell-Communication": 54,
     "spatiotemporal dynamics": 5,
-    "Other": 1260,
+    "Other": 1267,
     "Cell type Deconvolution": 13,
     "inputation": 1,
     "Subcellular localization": 20,
@@ -32,7 +32,7 @@
     "Data alignment / integration / imputation": 57,
     "single-cell differential expression analysis": 1,
     "Immune infiltration scoring": 2,
-    "Virtual staining (proteomics)": 19,
+    "Virtual staining (proteomics)": 20,
     "Data alignment / integration / imputation. Virtual staining": 1,
     "morphology": 1,
     "Registration": 1,
@@ -63,7 +63,7 @@
     "dimensionality reduction?": 1,
     "ML model": 4
   },
-  "total_datasets": 755,
+  "total_datasets": 758,
   "sp_datasets": 295,
   "st_datasets": 195,
   "organism_counts": {
@@ -86,7 +86,7 @@
     "?": 1,
     "M_AUTO_107": 1,
     "rat": 1,
-    "Homo sapiens": 41,
+    "Homo sapiens": 44,
     "Human": 3,
     "Mus musculus": 5,
     "bovine, mouse": 1,
@@ -96,7 +96,7 @@
     "Perkinsus chesapeaki": 1
   },
   "disease_counts": {
-    "unknown": 396,
+    "unknown": 395,
     "cancer": 31,
     "cancer - advanced": 1,
     "normal / disease": 2,
@@ -238,7 +238,9 @@
     "acute injury": 1,
     "ALS": 1,
     "rectal cancer": 1,
-    "cancer; diffuse large B-cell lymphoma": 1
+    "cancer; diffuse large B-cell lymphoma": 1,
+    "perkinsus infection": 1,
+    "salivary duct carcinoma": 3
   },
   "marker_counts": {
     "C": 1,
@@ -879,7 +881,9 @@
     "ELAVL2": 1,
     "ALDH1L1": 1,
     "SOD1": 1,
-    "LAMP2": 1
+    "LAMP2": 1,
+    "acetylated-tubulin": 1,
+    "astacin": 1
   },
   "tissue_counts": {
     "colorectal and prostate": 1,
@@ -1001,7 +1005,8 @@
     "mouse embryo": 1,
     "spinal cord": 1,
     "rectum": 1,
-    "zoospore": 1
+    "zoospore": 1,
+    "salivary duct carcinoma": 3
   },
   "platform_counts": {
     "CRC TSA mIF": 1,
@@ -1056,7 +1061,7 @@
     "mass spectrometry imaging": 1,
     "Microscopy": 2,
     "iCLAP": 4,
-    "mass spectrometry proteomics": 12,
+    "mass spectrometry proteomics": 13,
     "multiplexed cyclic imaging": 1,
     "multiplexed imaging": 1,
     "IMC-IF": 1,
@@ -1117,7 +1122,7 @@
     "The data used as input to the methods tested in this study, inclusive of the Stereo-CITE-seq and the in-house human lymph node data": 1,
     "Stereo-CITE-seq": 1,
     "CUT&Tag–RNA-seq": 1,
-    "cyclic immunofluorescence": 1,
+    "cyclic immunofluorescence": 2,
     "CITE-seq": 1,
     "spatial ATAC-RNA": 1,
     "CyTOF, CITE-seq": 1,
@@ -1150,7 +1155,8 @@
     "PhenoCycler; PhenoCycler Fusion": 2,
     "SMI": 1,
     "deep visual proteomics": 1,
-    "IMC; DSP": 1
+    "IMC; DSP": 1,
+    "multi-modal integration": 1
   },
   "disease_clean_counts": {
     "cancer": 153,
@@ -1251,7 +1257,9 @@
     "acute injury": 1,
     "ALS": 1,
     "rectal cancer": 1,
-    "cancer; diffuse large B-cell lymphoma": 1
+    "cancer; diffuse large B-cell lymphoma": 1,
+    "perkinsus infection": 1,
+    "salivary duct carcinoma": 3
   },
   "disease_specifics_counts": {
     "advanced stage": 1,
@@ -1312,8 +1320,8 @@
     "lung cancer": 2,
     "ovarian cancer": 1
   },
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-20",
   "last_human_review": "2026-10-25",
-  "unreviewed_papers": 1451,
-  "unreviewed_datasets": 655
+  "unreviewed_papers": 1462,
+  "unreviewed_datasets": 658
 }
