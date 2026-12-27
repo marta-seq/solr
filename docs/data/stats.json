@@ -1,9 +1,9 @@
 {
-  "total_papers": 1789,
+  "total_papers": 1794,
   "placeholders": 29,
   "curated": 305,
   "comp_methods": 708,
-  "applications": 1081,
+  "applications": 1086,
   "pipeline_counts": {
     "Preprocessing": 102,
     "Framework": 2,
@@ -21,7 +21,7 @@
     "Spatial Variable Genes": 16,
     "Cell-Cell-Communication": 54,
     "spatiotemporal dynamics": 5,
-    "Other": 1267,
+    "Other": 1272,
     "Cell type Deconvolution": 13,
     "inputation": 1,
     "Subcellular localization": 20,
@@ -1320,8 +1320,8 @@
     "lung cancer": 2,
     "ovarian cancer": 1
   },
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-27",
   "last_human_review": "2026-10-25",
-  "unreviewed_papers": 1462,
+  "unreviewed_papers": 1467,
   "unreviewed_datasets": 658
 }
